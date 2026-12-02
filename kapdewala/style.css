@@ -1,0 +1,14 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+main{height:100vh;height:100dvh;color:#452811;background:radial-gradient(ellipse at 50% 48%,#fff1d7,#f2dbb8 76%,#e6c8a0)}
+.scene{z-index:-1;pointer-events:none}.ridge{position:absolute;bottom:-1px;left:0;width:100%;height:45%;transform-origin:50% 100%}
+.brand{position:absolute;top:13%;width:min(69vw,510px);margin:0}.brand svg{width:100%}
+.sun{position:absolute;left:50%;top:53%;transform:translate(-50%,-50%);width:min(68vh,78vw);aspect-ratio:1;border-radius:50%;background:linear-gradient(#c78d55aa,#ebbb8280 65%,#f7dfba00)}
+.links{position:relative;width:min(256px,66vw);gap:12px}.links a{display:flex;align-items:center;justify-content:center;gap:13px;border:1px solid #67401f66;border-radius:100px;background:#fff2dce8;color:#452811;font:500 1.06rem/1.2 system-ui;text-decoration:none;min-height:52px;transition:background .22s,color .22s,scale .22s,box-shadow .22s}.links svg{font-size:22px}.links a:hover,.links a:focus-visible{background:#492b18;color:#fff2dc;scale:1.025;box-shadow:0 5px 20px #4b290d29}.links a:focus-visible{outline:3px solid #754c2c;outline-offset:3px}
+.grain{position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.68' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23g)' d='M0 0h140v140H0z'/%3E%3C/svg%3E");opacity:.14;mix-blend-mode:multiply}
+.flight{position:absolute;left:-30px;animation:fly 55s linear infinite}.flight svg{animation:wing 1.8s ease-in-out infinite alternate}@keyframes fly{to{transform:translate(110vw,-5vh)}}@keyframes wing{to{transform:rotate(-6deg) scaleY(.55)}}
+@media(max-width:600px){.ridge{width:100%;left:0;height:35.5%}.brand{top:16%}}
+@media(max-height:480px){.brand{top:5%;width:210px}.links{gap:5px}.links a{min-height:39px}}
+@media(prefers-reduced-motion:reduce){.flight{animation:none;left:76%}.flight:nth-last-child(2n){left:80%}.flight svg{animation:none}.links a{transition:none}}
+
