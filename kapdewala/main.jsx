@@ -2,6 +2,7 @@
 import {createRoot} from 'react-dom/client'
 import {motion,useReducedMotion} from 'framer-motion'
 import {FaWhatsapp,FaInstagram,FaGoogle} from 'react-icons/fa'
+import creditLogo from './adverse-creation.svg'
 import './style.css'
 
 const destinations=[
@@ -47,8 +48,11 @@ function Landscape({still}){
  {[0,1,2,3].map(n=><div className="flight" key={n} style={{top:(23+n*2.2)+'%',animationDelay:(-39+n*1.4)+'s'}}><svg viewBox="0 0 44 19" width={26-n*3}><path fill="#53351e" d="M0 10Q9 3 21 11 29 0 44 1 33 5 25 17l-5 1Q12 10 0 10"/></svg></div>)}</div>
 }
 function SocialLinks({still}){
- return <nav aria-label="Connect with Kapdewala" className="links flex flex-col">{destinations.map(([label,Icon,url],i)=><motion.a key={label} href={url} target="_blank" rel="noopener noreferrer" initial={still?false:{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{delay:.3+i*.16,duration:.7}}><Icon aria-hidden="true"/>{label}</motion.a>)}</nav>
+ return <div className="links"><nav aria-label="Connect with Kapdewala" className="social-rows flex flex-col">{destinations.map(([label,Icon,url],i)=><motion.a key={label} href={url} target="_blank" rel="noopener noreferrer" initial={still?false:{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{delay:.3+i*.16,duration:.7}}><Icon aria-hidden="true"/>{label}</motion.a>)}</nav></div>
 }
-function App(){const still=useReducedMotion();return <main className="relative isolate grid place-items-center overflow-hidden"><Landscape still={still}/><Wordmark still={still}/><SocialLinks still={still}/><div className="grain" aria-hidden="true"/></main>}
+function App(){const still=useReducedMotion();return <main className="relative isolate grid place-items-center overflow-hidden"><Landscape still={still}/><Wordmark still={still}/><SocialLinks still={still}/><div className="grain" aria-hidden="true"/><a className="credit-logo" href="https://www.adversecreation.in/" target="_blank" rel="noopener noreferrer"><img src={creditLogo} alt="Adverse Creation"/></a></main>}
 createRoot(document.getElementById('root')).render(<App/>)
+
+
+
 
