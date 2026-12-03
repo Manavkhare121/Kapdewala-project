@@ -6,9 +6,9 @@ import creditLogo from './adverse-creation.svg'
 import './style.css'
 
 const destinations=[
-  ['WhatsApp',FaWhatsapp,import.meta.env.VITE_WHATSAPP_URL || 'https://www.whatsapp.com/'],
-  ['Instagram',FaInstagram,import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/'],
-  ['Google',FaGoogle,import.meta.env.VITE_GOOGLE_URL || 'https://www.google.com/search?q=Kapdewala']
+  ['WhatsApp',FaWhatsapp,import.meta.env.VITE_WHATSAPP_URL || 'https://wa.me/917400812437'],
+  ['Instagram',FaInstagram,import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/kapdewala_minal?dmpr=MXY3czdoeG54ZGNnZQ%3D%3D&utm_source=qr'],
+  ['Google',FaGoogle,import.meta.env.VITE_GOOGLE_URL || 'https://maps.app.goo.gl/Dj4xtGyzEesKwz6E8?g_st=iw']
 ]
 function Wordmark({still}){
  return <motion.h1 className="brand" initial={still?false:{opacity:0,scale:.92}} animate={{opacity:1,scale:1}} transition={{duration:1.3}}>
@@ -52,6 +52,7 @@ function SocialLinks({still}){
 }
 function App(){const still=useReducedMotion();return <main className="relative isolate grid place-items-center overflow-hidden"><Landscape still={still}/><Wordmark still={still}/><SocialLinks still={still}/><div className="grain" aria-hidden="true"/><a className="credit-logo" href="https://www.adversecreation.in/" target="_blank" rel="noopener noreferrer"><img src={creditLogo} alt="Adverse Creation"/></a></main>}
 createRoot(document.getElementById('root')).render(<App/>)
+
 
 
 
